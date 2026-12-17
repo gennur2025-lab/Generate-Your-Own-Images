@@ -1,8 +1,0 @@
-streamlit
-diffusers
-transformers
-accelerate
-torch
-scipy
-safetensors
-Pillow
